@@ -15,8 +15,6 @@
 
 Confero is a cross-platform mobile application designed to provide seamless virtual communication and intelligent collaboration. The platform combines real-time video conferencing, attendance tracking, scheduling, collaboration tools, and AI-powered meeting summaries into a single unified application.
 
-The project was developed as a mini project by students of the Department of Computer Science and Engineering, RGUKT Basar.
-
 ---
 
 # ✨ Features
